@@ -7,8 +7,9 @@ const nextConfig = {
   async redirects() {
     return [
       {
-        source: "/rapat",
-        destination: "https://meet.google.com/pvq-onvj-ria",
+        source: "/feedback",
+        destination:
+          "https://docs.google.com/forms/d/e/1FAIpQLSdz1v3kugKjqmNuIbjX-3_3lLBUqkJ0e95b3YBc0RJDog4HUg/viewform",
         permanent: false,
       },
     ];
