@@ -15,7 +15,7 @@ const nextConfig = {
       {
         source: "/discord",
         destination:
-          "https://discord.gg/arhTEznVS",
+          "https://discord.gg/28E5Bwthk",
         permanent: false,
       },
     ];
