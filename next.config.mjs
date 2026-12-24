@@ -12,6 +12,12 @@ const nextConfig = {
           "https://docs.google.com/forms/d/e/1FAIpQLSdz1v3kugKjqmNuIbjX-3_3lLBUqkJ0e95b3YBc0RJDog4HUg/viewform",
         permanent: false,
       },
+      {
+        source: "/discord",
+        destination:
+          "https://discord.gg/arhTEznVS",
+        permanent: false,
+      },
     ];
   },
 };
