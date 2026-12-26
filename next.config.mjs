@@ -18,6 +18,18 @@ const nextConfig = {
           "https://discord.gg/28E5Bwthk",
         permanent: false,
       },
+       {
+        source: "/kti",
+        destination:
+          "https://drive.google.com/drive/folders/1N06RNHPeVKFa65qQyyIw_s895dmSZaAn",
+        permanent: false,
+      },
+       {
+        source: "/essay",
+        destination:
+          "https://drive.google.com/drive/folders/1aK-W-XFVJ6PpBKb_z_RIw4U1uAo1FYXy",
+        permanent: false,
+      },
     ];
   },
 };
